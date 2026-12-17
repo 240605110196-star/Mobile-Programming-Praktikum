@@ -23,4 +23,4 @@
 |  11 | 25-10-2025  | 08  | Ujian Tengah Seemester  | [UTS](https://drive.google.com/file/d/1RgbqkzimC4BOhBtqbJRaM6X-5m1bUYzZ/view?usp=drive_link) | [Program](https://github.com/240605110196-star/UTS_RuangKampusFlutter.git) |
 |  12 | 05-11-2025  | 09  | Akses Lokasi dengan GPS di Flutter  | [Modul 12](https://drive.google.com/file/d/1vOONw1i9jqHKQ-D9qp6uDbAB-iFMAUOG/view?usp=sharing) | [Program](https://github.com/240605110196-star/lokasi_flutter.git) |
 |  13 | 19-11-2025  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Modul 13](https://drive.google.com/file/d/1oT-2K7drWFmY_lF782_ESCmQOexr-HDl/view?usp=drive_link) | [Program](https://github.com/240605110196-star/flutter_crud_api.git) |
-|  14 | 11-12-2025  | 11  | Ujian Akhir Semester  | [UAS](https://drive.google.com/file/d/1oT-2K7drWFmY_lF782_ESCmQOexr-HDl/view?usp=drive_link) | [Program](https://github.com/240605110196-star/ruang_kampus_UAS.git) |
+|  14 | 11-12-2025  | 11  | Ujian Akhir Semester  | [UAS](https://drive.google.com/file/d/1ipMdjVJq1BekIht6fU8PUwHcu2H_yYPZ/view?usp=sharing) | [Program](https://github.com/240605110196-star/ruang_kampus_UAS.git) |
